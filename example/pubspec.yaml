@@ -1,0 +1,25 @@
+name: go_captcha_flutter_example
+description: Example app for go_captcha_flutter package
+publish_to: 'none'
+
+version: 0.0.1+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+  flutter: ">=2.5.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_captcha_flutter:
+    path: ../
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
